@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/wiseman-osm-mcp-badge.png)](https://mseep.ai/app/wiseman-osm-mcp)
+
 # MCP-OSM: OpenStreetMap Integration for MCP
 
 This package provides OpenStreetMap integration for MCP, allowing users to query
